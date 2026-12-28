@@ -45,8 +45,8 @@ To improve my JavaScript skills, logical thinking, DOM manipulation, and fronten
 
 **Rohit Dorugade**
 
-- GitHub: https://github.com/rohitdorugade1234/
-- LinkedIn: https://www.linkedin.com/in/rohit-dorugade/
+[GitHub](https://github.com/rohitdorugade1234/)
+[LinkedIn](https://www.linkedin.com/in/rohit-dorugade/)
 
 ## ⭐ Support
 
