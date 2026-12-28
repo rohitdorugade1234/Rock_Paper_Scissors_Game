@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rock Paper Scissors Game</title>
+</head>
+
+<body>
+    <header>
+        <h1>Rock Paper Scissors</h1>
+    </header>
+    <main class="game-shell">
+        <section class="game-card">
+            <div class="progress-bar">
+                <div class="player-dots" id="user-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <span class="target-tag">FIRST TO 5</span>
+                <div class="player-dots" id="comp-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+            <section class="choices">
+                <div class="choice-item">
+                    <div class="choice" id="rock">
+                        <img src="images/rock.png" alt="Rock" class="image">
+                    </div>
+                    <span class="choice-label">ROCK</span>
+                </div>
+                <div class="choice-item">
+                    <div class="choice" id="paper">
+                        <img src="images/paper.png" alt="Paper" class="image">
+                    </div>
+                    <span class="choice-label">PAPER</span>
+                </div>
+                <div class="choice-item">
+                    <div class="choice" id="scissors">
+                        <img src="images/scissor.png" alt="Scissors" class="image">
+                    </div>
+                    <span class="choice-label">SCISSORS</span>
+                </div>
+            </section>
+            <section class="score-board">
+                <div class="score">
+                    <p id="user-score">0</p>
+                    <p>You</p>
+                </div>
+                <div class="score">
+                    <p id="comp-score">0</p>
+                    <p>Computer</p>
+                </div>
+            </section>
+            <div class="msg-container">
+                <p id="msg">Play your move</p>
+            </div>
+            <div class="actions">
+                <button id="reset-btn">Reset Game</button>
+            </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
